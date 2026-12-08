@@ -1,0 +1,43 @@
+{
+  "app_title": "নোটিশ",
+  "mark_all_read": "সব পড়া হয়েছে",
+  "new_badge": "নতুন",
+  "unread_count": "{}টি অপঠিত",
+  "filters": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "states": {
+    "empty_title": "এখনও কোনো নোটিশ নেই",
+    "empty_subtitle": "আপনার স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "unread_empty_title": "সব নোটিশ পড়া হয়ে গেছে",
+    "unread_empty_subtitle": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই",
+    "error_title": "নোটিশ লোড করা যায়নি",
+    "error_subtitle": "আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "snackbar": {
+    "mark_read_failed": "পড়া হিসেবে চিহ্নিত করা যায়নি",
+    "mark_all_failed": "সবগুলো পড়া হিসেবে চিহ্নিত করা যায়নি",
+    "marked_read": "পড়া হিসেবে চিহ্নিত হয়েছে",
+    "marked_unread": "অপঠিত হিসেবে চিহ্নিত হয়েছে",
+    "retry": "আবার চেষ্টা",
+    "undo": "বাতিল"
+  },
+  "actions": {
+    "attachment": "সংযুক্তি",
+    "mark_read": "পড়া চিহ্নিত",
+    "mark_unread": "অপঠিত চিহ্নিত",
+    "language": "ভাষা",
+    "theme_light": "লাইট মোড",
+    "theme_dark": "ডার্ক মোড",
+    "debug_menu": "ডিবাগ",
+    "fail_next_load": "পরের লোড ব্যর্থ করুন",
+    "fail_next_save": "পরের সেভ ব্যর্থ করুন",
+    "empty_mock": "খালি রেসপন্স",
+    "reset_read_state": "পড়ার অবস্থা রিসেট করুন"
+  }
+}
