@@ -50,3 +50,4 @@ app.*.map.json
 # Assessment brief & local planning (excluded from repo)
 Assessment Brief.pdf
 milestones.md
+AI_PROMPTS.md
