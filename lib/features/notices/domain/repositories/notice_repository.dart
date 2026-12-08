@@ -25,5 +25,6 @@ abstract interface class NoticeRepository {
 
 /// Overridden in [ProviderScope] at app startup so presentation never imports data.
 final noticeRepositoryProvider = Provider<NoticeRepository>(
-  (ref) => throw UnimplementedError('noticeRepositoryProvider must be overridden'),
+  (ref) =>
+      throw UnimplementedError('noticeRepositoryProvider must be overridden'),
 );
