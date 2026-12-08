@@ -29,10 +29,7 @@ class NoticesHeader extends ConsumerWidget {
       ),
       child: Row(
         children: [
-          Text(
-            'app_title'.tr(),
-            style: context.textTheme.headlineSmall,
-          ),
+          Text('app_title'.tr(), style: context.textTheme.headlineSmall),
           if (unread > 0) ...[
             SizedBox(width: spacing.sm),
             Container(

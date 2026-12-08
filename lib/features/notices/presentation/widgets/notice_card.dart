@@ -40,18 +40,14 @@ class NoticeCard extends StatelessWidget {
         icon: isUnread
             ? Icons.mark_email_read_rounded
             : Icons.mark_email_unread_rounded,
-        label: isUnread
-            ? 'actions.mark_read'.tr()
-            : 'actions.mark_unread'.tr(),
+        label: isUnread ? 'actions.mark_read'.tr() : 'actions.mark_unread'.tr(),
       ),
       secondaryBackground: _SwipeActionBackground(
         alignment: Alignment.centerRight,
         icon: isUnread
             ? Icons.mark_email_read_rounded
             : Icons.mark_email_unread_rounded,
-        label: isUnread
-            ? 'actions.mark_read'.tr()
-            : 'actions.mark_unread'.tr(),
+        label: isUnread ? 'actions.mark_read'.tr() : 'actions.mark_unread'.tr(),
       ),
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
@@ -113,13 +109,13 @@ class NoticeCard extends StatelessWidget {
                                       notice.titleFor(lang),
                                       style: context.textTheme.titleMedium
                                           ?.copyWith(
-                                        fontWeight: isUnread
-                                            ? FontWeight.w700
-                                            : FontWeight.w500,
-                                        color: isUnread
-                                            ? colors.inkPrimary
-                                            : colors.inkSecondary,
-                                      ),
+                                            fontWeight: isUnread
+                                                ? FontWeight.w700
+                                                : FontWeight.w500,
+                                            color: isUnread
+                                                ? colors.inkPrimary
+                                                : colors.inkSecondary,
+                                          ),
                                     ),
                                   ),
                                 ],
@@ -150,10 +146,11 @@ class NoticeCard extends StatelessWidget {
                                 ),
                                 child: Text(
                                   'new_badge'.tr(),
-                                  style: context.textTheme.labelMedium?.copyWith(
-                                    color: colors.primary,
-                                    fontWeight: FontWeight.w700,
-                                  ),
+                                  style: context.textTheme.labelMedium
+                                      ?.copyWith(
+                                        color: colors.primary,
+                                        fontWeight: FontWeight.w700,
+                                      ),
                                 ),
                               ),
                             SizedBox(height: spacing.xs),
@@ -178,10 +175,7 @@ class NoticeCard extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Divider(
-                              height: 1,
-                              color: colors.borderSubtle,
-                            ),
+                            Divider(height: 1, color: colors.borderSubtle),
                             SizedBox(height: spacing.sm),
                             Text(
                               notice.bodyFor(lang),
@@ -227,19 +221,16 @@ class NoticeCard extends StatelessWidget {
 }
 
 class _CategoryIconBox extends StatelessWidget {
-  const _CategoryIconBox({
-    required this.category,
-    required this.isUnread,
-  });
+  const _CategoryIconBox({required this.category, required this.isUnread});
 
   final NoticeCategory category;
   final bool isUnread;
 
   IconData get _icon => switch (category) {
-        NoticeCategory.exams => Icons.campaign_rounded,
-        NoticeCategory.classes => Icons.videocam_rounded,
-        NoticeCategory.general => Icons.event_note_rounded,
-      };
+    NoticeCategory.exams => Icons.campaign_rounded,
+    NoticeCategory.classes => Icons.videocam_rounded,
+    NoticeCategory.general => Icons.event_note_rounded,
+  };
 
   @override
   Widget build(BuildContext context) {
