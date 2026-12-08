@@ -7,6 +7,7 @@ import 'package:notice_101/core/network/mock_notice_adapter.dart';
 import 'package:notice_101/core/router/app_router.dart';
 import 'package:notice_101/core/storage/read_state_storage.dart';
 import 'package:notice_101/core/theme/app_theme.dart';
+import 'package:notice_101/core/theme/theme_mode_provider.dart';
 import 'package:notice_101/features/notices/data/datasources/notice_remote_datasource.dart';
 import 'package:notice_101/features/notices/data/repositories/notice_repository_impl.dart';
 import 'package:notice_101/features/notices/domain/repositories/notice_repository.dart';
@@ -42,16 +43,18 @@ Future<void> main() async {
   );
 }
 
-class NoticeApp extends StatelessWidget {
+class NoticeApp extends ConsumerWidget {
   const NoticeApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final themeMode = ref.watch(themeModeControllerProvider);
     return MaterialApp.router(
       title: 'Notice 101',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
+      themeMode: themeMode,
       routerConfig: appRouter,
       localizationsDelegates: context.localizationDelegates,
       supportedLocales: context.supportedLocales,
