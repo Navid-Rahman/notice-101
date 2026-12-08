@@ -1,3 +1,5 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 /// Deterministic debug switches for testing Error, Empty, and Rollback states.
 class DebugControls {
   DebugControls({
@@ -22,3 +24,5 @@ class DebugControls {
     return true;
   }
 }
+
+final debugControlsProvider = Provider<DebugControls>((ref) => DebugControls());

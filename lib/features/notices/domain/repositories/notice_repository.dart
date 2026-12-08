@@ -1,3 +1,4 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:notice_101/features/notices/domain/entities/notice.dart';
 
 /// Domain-level failure so raw network or storage errors never reach the UI.
@@ -21,3 +22,8 @@ abstract interface class NoticeRepository {
 
   Future<void> resetReadState();
 }
+
+/// Overridden in [ProviderScope] at app startup so presentation never imports data.
+final noticeRepositoryProvider = Provider<NoticeRepository>(
+  (ref) => throw UnimplementedError('noticeRepositoryProvider must be overridden'),
+);
