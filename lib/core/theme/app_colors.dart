@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 /// Palette and semantic color tokens for Notice 101 in Light & Dark modes.
+/// Built strictly around the brief's suggested palette:
+/// #0891B2 (primary), #E6F6FA (tint), #0F2530 (dark ink/surface), #E5484D (error).
 @immutable
 class AppColorTokens extends ThemeExtension<AppColorTokens> {
   const AppColorTokens({
@@ -43,38 +45,38 @@ class AppColorTokens extends ThemeExtension<AppColorTokens> {
     primary: Color(0xFF0891B2),
     primaryTint: Color(0xFFE6F6FA),
     inkPrimary: Color(0xFF0F2530),
-    inkSecondary: Color(0xFF516670),
-    inkMuted: Color(0xFF8396A0),
-    surfaceBackground: Color(0xFFF8FAFB),
+    inkSecondary: Color(0xFF5A6B75),
+    inkMuted: Color(0xFF94A3AD),
+    surfaceBackground: Color(0xFFFFFFFF),
     surfaceCard: Color(0xFFFFFFFF),
-    surfaceReadCard: Color(0xFFF3F6F8),
-    borderSubtle: Color(0xFFE2EBEF),
-    borderUnread: Color(0xFF8AD2E3),
+    surfaceReadCard: Color(0xFFFAFAFB),
+    borderSubtle: Color(0xFFE5E9EC),
+    borderUnread: Color(0xFFD5E9EF),
     error: Color(0xFFE5484D),
-    errorTint: Color(0xFFFCECEC),
+    errorTint: Color(0xFFFDECEC),
     snackbarBackground: Color(0xFF0F2530),
     snackbarForeground: Color(0xFFFFFFFF),
-    skeletonBase: Color(0xFFE1E8EC),
-    skeletonHighlight: Color(0xFFF1F5F7),
+    skeletonBase: Color(0xFFE8ECEF),
+    skeletonHighlight: Color(0xFFF4F6F8),
   );
 
   static const dark = AppColorTokens(
-    primary: Color(0xFF22B8D6),
-    primaryTint: Color(0xFF123440),
-    inkPrimary: Color(0xFFECF4F7),
-    inkSecondary: Color(0xFF9EB2BC),
-    inkMuted: Color(0xFF6B7E88),
-    surfaceBackground: Color(0xFF0B171E),
-    surfaceCard: Color(0xFF132530),
-    surfaceReadCard: Color(0xFF0F1E27),
-    borderSubtle: Color(0xFF1E3440),
-    borderUnread: Color(0xFF1F667C),
-    error: Color(0xFFF26368),
-    errorTint: Color(0xFF3A1B1E),
-    snackbarBackground: Color(0xFF1B3340),
-    snackbarForeground: Color(0xFFECF4F7),
-    skeletonBase: Color(0xFF1A2D38),
-    skeletonHighlight: Color(0xFF243B48),
+    primary: Color(0xFF0891B2),
+    primaryTint: Color(0xFF163544),
+    inkPrimary: Color(0xFFF3F7F9),
+    inkSecondary: Color(0xFFA7B7C0),
+    inkMuted: Color(0xFF6E828D),
+    surfaceBackground: Color(0xFF0F2530),
+    surfaceCard: Color(0xFF16303D),
+    surfaceReadCard: Color(0xFF122935),
+    borderSubtle: Color(0xFF234150),
+    borderUnread: Color(0xFF285366),
+    error: Color(0xFFE5484D),
+    errorTint: Color(0xFF3A1E24),
+    snackbarBackground: Color(0xFF1E3B4A),
+    snackbarForeground: Color(0xFFF3F7F9),
+    skeletonBase: Color(0xFF1A3644),
+    skeletonHighlight: Color(0xFF234556),
   );
 
   @override
